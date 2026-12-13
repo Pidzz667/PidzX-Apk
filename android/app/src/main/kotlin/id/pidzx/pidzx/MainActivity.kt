@@ -61,7 +61,7 @@ class MainActivity: FlutterActivity() {
                 "openDndSettings" -> {
                     try {
                         val intent = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                            Intent(android.provider.Settings.ACTION_ZEN_MODE_SETTINGS)
+                            Intent("android.settings.ZEN_MODE_SETTINGS")
                         } else {
                             Intent(android.provider.Settings.ACTION_SOUND_SETTINGS)
                         }
